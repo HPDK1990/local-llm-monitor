@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行期产物
+*.log
+logs/
+reports/
+
+# 敏感信息 (绝不提交)
+.env
+*.env
+secrets.json
+auth.json
+credentials*
+*.key
+*.pem
+app_root.txt
+
+# 工具缓存 (含**绝对路径** —— 提交上去等于泄露机器路径)
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 封存件 (二进制, 用 git tag 就够)
+封存/
+*.zip
+
+# 本地发布工作区
+*-public/
+*_idem/

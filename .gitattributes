@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.py text diff=python
+*.md text
+*.bat text eol=crlf
+*.vbs text eol=crlf
+*.json text
+*.ico binary
+*.png binary

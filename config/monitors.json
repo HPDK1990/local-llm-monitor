@@ -1,0 +1,34 @@
+{
+  "refresh_seconds": 2.0,
+  "log_tail_bytes": 262144,
+  "gpu": true,
+  "speed_window_seconds": 10.0,
+  "floating": {
+    "enabled": true,
+    "mode": "compact",
+    "refresh_seconds": 2.0
+  },
+  "servers": [
+    {
+      "name": "Muse Glimmer 1.5",
+      "port": 14321,
+      "url": "http://127.0.0.1:14321",
+      "log_glob": "*-server.log.err",
+      "enabled": true
+    },
+    {
+      "name": "Qwen3.8-27B",
+      "port": 14320,
+      "url": "http://127.0.0.1:14320",
+      "log_glob": "qwen-server.log.err",
+      "enabled": false
+    },
+    {
+      "name": "Hermes Router",
+      "port": 18434,
+      "url": "http://127.0.0.1:18434",
+      "log_glob": "",
+      "enabled": true
+    }
+  ]
+}
